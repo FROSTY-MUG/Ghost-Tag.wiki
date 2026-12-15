@@ -4,7 +4,7 @@
 
 # Ghost-Tag Wiki
 
-Welcome to the official **Ghost-Tag** (`v2.1.0` unreleased staging) wiki. Notice that the latest published GitHub Release is **`v2.0.6`**; physical NFC handset, ACR122U, ESP32/PN532, iOS CoreNFC, and live hosted Supabase deployment remain open release gates ([PROJECT-STATUS.md](https://github.com/FROSTY-MUG/Ghost-Tag/blob/main/PROJECT-STATUS.md)).
+Welcome to the official **Ghost-Tag** (`v2.2.0` unreleased staging) wiki. Notice that the latest published GitHub Release is **`v2.0.6`**; physical NFC handset, ACR122U, ESP32/PN532, iOS CoreNFC, live hosted Supabase deployment, and Cloudflare Pages live deployment remain open release gates ([CANONICAL-STATUS.md](https://github.com/FROSTY-MUG/Ghost-Tag/blob/main/docs/CANONICAL-STATUS.md), [PROJECT-STATUS.md](https://github.com/FROSTY-MUG/Ghost-Tag/blob/main/PROJECT-STATUS.md)).
 
 > **Core Promise**:
 > Encrypted NFC storage.
@@ -45,8 +45,8 @@ Welcome to the official **Ghost-Tag** (`v2.1.0` unreleased staging) wiki. Notice
 | **Vaults** | **[Decrypt Flow](Decrypt)** | Tag scanning, constant-time GCM verification, and decryption |
 | **Vaults** | **[Batch Write](Batch-Write)** | Multi-tag `v2` distribution (`NTAG215`/`NTAG216` only) |
 | **Vaults** | **[Batch Read](Batch-Read)** | Order-independent scanning and 72h volatile RAM cache |
-| **Platforms** | **[Android Installation](Android-Installation)** | Signed APK installation (`v2.1.0` emulator-verified; physical handset pending) |
-| **Platforms** | **[iOS Status](iOS-Status)** | `v2.1.0` Xcode foundation & deferred PR `#25` CoreNFC checklist (`iOS Beta`) |
+| **Platforms** | **[Android Installation](Android-Installation)** | Signed APK installation (`v2.0.6` release / `v2.2.0` staging; emulator-verified; physical handset pending) |
+| **Platforms** | **[iOS Status](iOS-Status)** | `v2.2.0` Xcode foundation & deferred PR `#25` CoreNFC checklist (`iOS Beta`) |
 | **Platforms** | **[Web App](Web-App)** | GitHub Pages companion, WASM Argon2id, and Web NFC boundaries |
 | **Platforms** | **[Ghost Bridge](Ghost-Bridge)** | Authenticated `127.0.0.1:41789` PC/SC & ESP32/PN532 desktop bridge (hardware pending) |
 | **Cloud** | **[Supabase Backend](Supabase-Backend)** | Undeployed SQL migrations, RLS lockdown, Free-Tier policy (`mock-tested`) |
@@ -55,11 +55,11 @@ Welcome to the official **Ghost-Tag** (`v2.1.0` unreleased staging) wiki. Notice
 | **Quality** | **[Testing & CI](Testing-and-CI)** | Automated Jest/CodeQL/audit coverage vs. unexecuted hardware tests |
 | **Quality** | **[Physical Hardware Validation](Physical-Hardware-Validation)** | Verified vs. pending physical NFC/ACR122U/PN532/iOS gates |
 | **Quality** | **[Known Limitations](Known-Limitations)** | Hardware, recovery, and Supabase Free-Tier boundaries |
-| **Project** | **[Roadmap](Roadmap)** | `Planned`/`Blocked`/`Proposed` matrix for `v2.1.0` and `v2.2+` |
+| **Project** | **[Roadmap](Roadmap)** | `Planned`/`Blocked`/`Proposed` matrix for `v2.2.0` and `v2.3+` |
 | **Project** | **[Future Prospects](Future-Prospects)** | Exploratory long-term ideas (no committed timelines) |
 | **Project** | **[Contributing](Contributing)** | PR workflow, branch protection, and verification gates |
 | **Project** | **[Security Reporting](Security-Reporting)** | Private coordinated disclosure & zero-secrets rules (`72h` SLA) |
-| **Project** | **[Release History](Release-History)** | Published `v2.0.6` baseline vs. unreleased `v2.1.0` staging state |
+| **Project** | **[Release History](Release-History)** | Published `v2.0.6` baseline vs. unreleased `v2.2.0` staging state |
 | **Support** | **[FAQ](FAQ)** | Pointer to root [FAQ.md](https://github.com/FROSTY-MUG/Ghost-Tag/blob/main/FAQ.md) |
 | **Support** | **[Glossary](Glossary)** | Canonical cryptography, NFC, and architecture terms |
 | **Support** | **[Troubleshooting](Troubleshooting)** | Common NFC, bridge, and recovery diagnostics |
